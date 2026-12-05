@@ -1,0 +1,20 @@
+{
+    "12345678A": {
+        "nombre": "Juan",
+        "apellidos": "Pérez García",
+        "ciclo": "DAW",
+        "curso": 1
+    },
+    "87654321B": {
+        "nombre": "María",
+        "apellidos": "López Fernández",
+        "ciclo": "DAM",
+        "curso": 2
+    },
+    "12312312A": {
+        "nombre": "Juan",
+        "apellidos": "Pérez García",
+        "ciclo": "DAW",
+        "curso": 2
+    }
+}

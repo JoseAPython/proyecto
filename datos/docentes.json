@@ -1,0 +1,16 @@
+{
+    "12345678A": {
+        "nombre": "Pedro",
+        "apellidos": "García Martínez",
+        "especialidad": "Informática",
+        "ciclos": "ASIR",
+        "módulos": "AD"
+    },
+    "87654321B": {
+        "nombre": "Laura",
+        "apellidos": "López Sánchez",
+        "especialidad": "Administración",
+        "ciclos": "DAW",
+        "módulos": "DWES"
+    }
+}
