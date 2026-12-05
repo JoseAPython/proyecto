@@ -13,13 +13,13 @@ def cargarInterfaz() -> None:
 
 def mostrarBannerInicio() -> None:
     print("\n===================================")
-    print("     GESTIÓN DE CENTRO EDUCATIVO")
+    print("    GESTIÓN DE CENTRO EDUCATIVO")
     print("===================================")
 
 
 def mostrarBannerFin() -> None:
     print("\n===================================")
-    print("     CERRANDO PROGRAMA")
+    print("         CERRANDO PROGRAMA")
     print("===================================")
 
 

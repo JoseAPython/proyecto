@@ -12,5 +12,12 @@
         "especialidad": "Administración",
         "ciclos": "DAW",
         "módulos": "DWES"
+    },
+    "12012389F": {
+        "nombre": "Luis",
+        "apellidos": "Lopez Lopez",
+        "especialidad": "Economía",
+        "ciclos": "FINANZAS",
+        "modulos": "EPR"
     }
 }
